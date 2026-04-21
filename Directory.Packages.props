@@ -1,0 +1,34 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <!-- Nuget package versions -->
+    <AkkaHostingVersion>1.5.60</AkkaHostingVersion>
+  </PropertyGroup>
+  <!-- App dependencies -->
+  <ItemGroup>
+    <PackageVersion Include="Akka.Hosting" Version="$(AkkaHostingVersion)"/>
+    <PackageVersion Include="Akka.Hosting.TestKit" Version="$(AkkaHostingVersion)"/>
+    <PackageVersion Include="Akka.Serialization.MessagePack2" Version="1.5.60"/>
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.3"/>
+    <PackageVersion Include="MessagePack" Version="3.1.4"/>
+  </ItemGroup>
+  <!-- Test dependencies -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.0.1"/>
+    <PackageVersion Include="xunit" Version="2.9.3"/>
+    <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.5"/>
+    <PackageVersion Include="FluentAssertions" Version="8.8.0"/>
+  </ItemGroup>
+  <!-- Benchmark dependencies -->
+  <ItemGroup>
+    <PackageVersion Include="BenchmarkDotNet" Version="0.15.8"/>
+  </ItemGroup>
+  <!-- SourceLink support for all Akka.NET projects -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="8.0.0"/>
+  </ItemGroup>
+  <!-- Source generator dependencies -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="4.12.0"/>
+  </ItemGroup>
+</Project>
